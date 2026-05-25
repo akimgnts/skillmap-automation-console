@@ -1,0 +1,211 @@
+{
+  "export_metadata": {
+    "generated_at": "2026-05-25T21:27:15.767722+00:00",
+    "source": "skillmap_snapshot",
+    "version": "v1",
+    "total_source_rows": 876,
+    "exported_rows": 5
+  },
+  "items": [
+    {
+      "workflow_id": "wf-offer-ingestion",
+      "name": "Offer Ingestion Pipeline",
+      "type": "ingestion",
+      "status": "healthy",
+      "trigger": "scheduled",
+      "input_domains": [
+        "engineering"
+      ],
+      "input_skills": [
+        "project management"
+      ],
+      "throughput_estimate": 400,
+      "last_run_at": "2026-05-25T21:27:15.767149+00:00",
+      "success_rate": 0.99,
+      "linked_entities": {
+        "offers": [
+          "106",
+          "151",
+          "633"
+        ],
+        "skills": [
+          "project management"
+        ]
+      },
+      "synthetic": true,
+      "evidence_refs": {
+        "domains": [
+          "engineering"
+        ],
+        "skills": [
+          "project management"
+        ],
+        "offers": [
+          "106",
+          "151",
+          "633"
+        ]
+      }
+    },
+    {
+      "workflow_id": "wf-skill-enrichment",
+      "name": "Skill Enrichment Pipeline",
+      "type": "enrichment",
+      "status": "healthy",
+      "trigger": "scheduled",
+      "input_domains": [
+        "sales"
+      ],
+      "input_skills": [
+        "business intelligence"
+      ],
+      "throughput_estimate": 383,
+      "last_run_at": "2026-05-25T21:27:15.767550+00:00",
+      "success_rate": 0.96,
+      "linked_entities": {
+        "offers": [
+          "106",
+          "151",
+          "633"
+        ],
+        "skills": [
+          "business intelligence"
+        ]
+      },
+      "synthetic": true,
+      "evidence_refs": {
+        "domains": [
+          "sales"
+        ],
+        "skills": [
+          "business intelligence"
+        ],
+        "offers": [
+          "106",
+          "151",
+          "633"
+        ]
+      }
+    },
+    {
+      "workflow_id": "wf-domain-classification",
+      "name": "Domain Classification Pipeline",
+      "type": "classification",
+      "status": "degraded",
+      "trigger": "scheduled",
+      "input_domains": [
+        "supply"
+      ],
+      "input_skills": [
+        "compliance"
+      ],
+      "throughput_estimate": 366,
+      "last_run_at": "2026-05-25T21:27:15.767557+00:00",
+      "success_rate": 0.93,
+      "linked_entities": {
+        "offers": [
+          "106",
+          "151",
+          "633"
+        ],
+        "skills": [
+          "compliance"
+        ]
+      },
+      "synthetic": true,
+      "evidence_refs": {
+        "domains": [
+          "supply"
+        ],
+        "skills": [
+          "compliance"
+        ],
+        "offers": [
+          "106",
+          "151",
+          "633"
+        ]
+      }
+    },
+    {
+      "workflow_id": "wf-market-report",
+      "name": "Market Report Generator",
+      "type": "reporting",
+      "status": "healthy",
+      "trigger": "scheduled",
+      "input_domains": [
+        "finance"
+      ],
+      "input_skills": [
+        "data analysis"
+      ],
+      "throughput_estimate": 349,
+      "last_run_at": "2026-05-25T21:27:15.767561+00:00",
+      "success_rate": 0.9,
+      "linked_entities": {
+        "offers": [
+          "106",
+          "151",
+          "633"
+        ],
+        "skills": [
+          "data analysis"
+        ]
+      },
+      "synthetic": true,
+      "evidence_refs": {
+        "domains": [
+          "finance"
+        ],
+        "skills": [
+          "data analysis"
+        ],
+        "offers": [
+          "106",
+          "151",
+          "633"
+        ]
+      }
+    },
+    {
+      "workflow_id": "wf-webhook-sync",
+      "name": "Webhook Sync Notion Slack n8n",
+      "type": "sync",
+      "status": "healthy",
+      "trigger": "webhook",
+      "input_domains": [
+        "data"
+      ],
+      "input_skills": [
+        "b2b sales"
+      ],
+      "throughput_estimate": 332,
+      "last_run_at": "2026-05-25T21:27:15.767565+00:00",
+      "success_rate": 0.87,
+      "linked_entities": {
+        "offers": [
+          "106",
+          "151",
+          "633"
+        ],
+        "skills": [
+          "b2b sales"
+        ]
+      },
+      "synthetic": true,
+      "evidence_refs": {
+        "domains": [
+          "data"
+        ],
+        "skills": [
+          "b2b sales"
+        ],
+        "offers": [
+          "106",
+          "151",
+          "633"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,731 @@
+{
+  "export_metadata": {
+    "generated_at": "2026-05-25T21:27:15.767724+00:00",
+    "source": "skillmap_snapshot",
+    "version": "v1",
+    "total_source_rows": 876,
+    "exported_rows": 24
+  },
+  "items": [
+    {
+      "event_id": "evt-0001",
+      "source": "slack",
+      "status": "delivered",
+      "event_type": "offer.snapshot.updated",
+      "related_workflow_id": "wf-offer-ingestion",
+      "domain": "data",
+      "skill_refs": [
+        "machine learning algorithms application",
+        "automated data pipelines development"
+      ],
+      "offer_refs": [
+        "106"
+      ],
+      "created_at": "2026-05-25T21:27:15.767580+00:00",
+      "latency_ms": 120,
+      "synthetic": true,
+      "evidence_refs": {
+        "domains": [
+          "data"
+        ],
+        "skills": [
+          "machine learning algorithms application",
+          "automated data pipelines development"
+        ],
+        "offers": [
+          "106"
+        ]
+      }
+    },
+    {
+      "event_id": "evt-0002",
+      "source": "notion",
+      "status": "delivered",
+      "event_type": "skill.graph.refreshed",
+      "related_workflow_id": "wf-skill-enrichment",
+      "domain": "sales",
+      "skill_refs": [
+        "presentation creation",
+        "sales support and proposal preparation"
+      ],
+      "offer_refs": [
+        "151"
+      ],
+      "created_at": "2026-05-25T21:27:15.767587+00:00",
+      "latency_ms": 157,
+      "synthetic": true,
+      "evidence_refs": {
+        "domains": [
+          "sales"
+        ],
+        "skills": [
+          "presentation creation",
+          "sales support and proposal preparation"
+        ],
+        "offers": [
+          "151"
+        ]
+      }
+    },
+    {
+      "event_id": "evt-0003",
+      "source": "n8n",
+      "status": "delivered",
+      "event_type": "offer.snapshot.updated",
+      "related_workflow_id": "wf-domain-classification",
+      "domain": "engineering",
+      "skill_refs": [
+        "continuous improvement initiatives",
+        "cost efficiency analysis"
+      ],
+      "offer_refs": [
+        "633"
+      ],
+      "created_at": "2026-05-25T21:27:15.767595+00:00",
+      "latency_ms": 194,
+      "synthetic": true,
+      "evidence_refs": {
+        "domains": [
+          "engineering"
+        ],
+        "skills": [
+          "continuous improvement initiatives",
+          "cost efficiency analysis"
+        ],
+        "offers": [
+          "633"
+        ]
+      }
+    },
+    {
+      "event_id": "evt-0004",
+      "source": "github",
+      "status": "retrying",
+      "event_type": "skill.graph.refreshed",
+      "related_workflow_id": "wf-market-report",
+      "domain": "data",
+      "skill_refs": [
+        "cloud architecture",
+        "frontend development"
+      ],
+      "offer_refs": [
+        "582"
+      ],
+      "created_at": "2026-05-25T21:27:15.767599+00:00",
+      "latency_ms": 231,
+      "synthetic": true,
+      "evidence_refs": {
+        "domains": [
+          "data"
+        ],
+        "skills": [
+          "cloud architecture",
+          "frontend development"
+        ],
+        "offers": [
+          "582"
+        ]
+      }
+    },
+    {
+      "event_id": "evt-0005",
+      "source": "slack",
+      "status": "failed",
+      "event_type": "offer.snapshot.updated",
+      "related_workflow_id": "wf-webhook-sync",
+      "domain": "engineering",
+      "skill_refs": [
+        "conformité aux normes électriques",
+        "coordination technique"
+      ],
+      "offer_refs": [
+        "163"
+      ],
+      "created_at": "2026-05-25T21:27:15.767602+00:00",
+      "latency_ms": 268,
+      "synthetic": true,
+      "evidence_refs": {
+        "domains": [
+          "engineering"
+        ],
+        "skills": [
+          "conformité aux normes électriques",
+          "coordination technique"
+        ],
+        "offers": [
+          "163"
+        ]
+      }
+    },
+    {
+      "event_id": "evt-0006",
+      "source": "notion",
+      "status": "delivered",
+      "event_type": "skill.graph.refreshed",
+      "related_workflow_id": "wf-offer-ingestion",
+      "domain": "data",
+      "skill_refs": [
+        "functional support",
+        "process analysis and improvement"
+      ],
+      "offer_refs": [
+        "180"
+      ],
+      "created_at": "2026-05-25T21:27:15.767606+00:00",
+      "latency_ms": 305,
+      "synthetic": true,
+      "evidence_refs": {
+        "domains": [
+          "data"
+        ],
+        "skills": [
+          "functional support",
+          "process analysis and improvement"
+        ],
+        "offers": [
+          "180"
+        ]
+      }
+    },
+    {
+      "event_id": "evt-0007",
+      "source": "n8n",
+      "status": "delivered",
+      "event_type": "offer.snapshot.updated",
+      "related_workflow_id": "wf-skill-enrichment",
+      "domain": "finance",
+      "skill_refs": [
+        "budget management",
+        "financial compliance"
+      ],
+      "offer_refs": [
+        "111"
+      ],
+      "created_at": "2026-05-25T21:27:15.767610+00:00",
+      "latency_ms": 342,
+      "synthetic": true,
+      "evidence_refs": {
+        "domains": [
+          "finance"
+        ],
+        "skills": [
+          "budget management",
+          "financial compliance"
+        ],
+        "offers": [
+          "111"
+        ]
+      }
+    },
+    {
+      "event_id": "evt-0008",
+      "source": "github",
+      "status": "delivered",
+      "event_type": "skill.graph.refreshed",
+      "related_workflow_id": "wf-domain-classification",
+      "domain": "supply",
+      "skill_refs": [
+        "amélioration continue",
+        "gestion de la chaîne d'approvisionnement"
+      ],
+      "offer_refs": [
+        "260"
+      ],
+      "created_at": "2026-05-25T21:27:15.767613+00:00",
+      "latency_ms": 379,
+      "synthetic": true,
+      "evidence_refs": {
+        "domains": [
+          "supply"
+        ],
+        "skills": [
+          "amélioration continue",
+          "gestion de la chaîne d'approvisionnement"
+        ],
+        "offers": [
+          "260"
+        ]
+      }
+    },
+    {
+      "event_id": "evt-0009",
+      "source": "slack",
+      "status": "retrying",
+      "event_type": "offer.snapshot.updated",
+      "related_workflow_id": "wf-market-report",
+      "domain": "marketing",
+      "skill_refs": [
+        "sql querying",
+        "event marketing coordination"
+      ],
+      "offer_refs": [
+        "216"
+      ],
+      "created_at": "2026-05-25T21:27:15.767617+00:00",
+      "latency_ms": 416,
+      "synthetic": true,
+      "evidence_refs": {
+        "domains": [
+          "marketing"
+        ],
+        "skills": [
+          "sql querying",
+          "event marketing coordination"
+        ],
+        "offers": [
+          "216"
+        ]
+      }
+    },
+    {
+      "event_id": "evt-0010",
+      "source": "notion",
+      "status": "failed",
+      "event_type": "skill.graph.refreshed",
+      "related_workflow_id": "wf-webhook-sync",
+      "domain": "supply",
+      "skill_refs": [
+        "logistics invoice checks",
+        "order management coordination"
+      ],
+      "offer_refs": [
+        "295"
+      ],
+      "created_at": "2026-05-25T21:27:15.767620+00:00",
+      "latency_ms": 453,
+      "synthetic": true,
+      "evidence_refs": {
+        "domains": [
+          "supply"
+        ],
+        "skills": [
+          "logistics invoice checks",
+          "order management coordination"
+        ],
+        "offers": [
+          "295"
+        ]
+      }
+    },
+    {
+      "event_id": "evt-0011",
+      "source": "n8n",
+      "status": "delivered",
+      "event_type": "offer.snapshot.updated",
+      "related_workflow_id": "wf-offer-ingestion",
+      "domain": "data",
+      "skill_refs": [
+        "collaboration with multidisciplinary teams",
+        "data analysis of customer conversations"
+      ],
+      "offer_refs": [
+        "304"
+      ],
+      "created_at": "2026-05-25T21:27:15.767624+00:00",
+      "latency_ms": 490,
+      "synthetic": true,
+      "evidence_refs": {
+        "domains": [
+          "data"
+        ],
+        "skills": [
+          "collaboration with multidisciplinary teams",
+          "data analysis of customer conversations"
+        ],
+        "offers": [
+          "304"
+        ]
+      }
+    },
+    {
+      "event_id": "evt-0012",
+      "source": "github",
+      "status": "delivered",
+      "event_type": "skill.graph.refreshed",
+      "related_workflow_id": "wf-skill-enrichment",
+      "domain": "engineering",
+      "skill_refs": [
+        "api development",
+        "ci/cd pipelines"
+      ],
+      "offer_refs": [
+        "368"
+      ],
+      "created_at": "2026-05-25T21:27:15.767628+00:00",
+      "latency_ms": 527,
+      "synthetic": true,
+      "evidence_refs": {
+        "domains": [
+          "engineering"
+        ],
+        "skills": [
+          "api development",
+          "ci/cd pipelines"
+        ],
+        "offers": [
+          "368"
+        ]
+      }
+    },
+    {
+      "event_id": "evt-0013",
+      "source": "slack",
+      "status": "delivered",
+      "event_type": "offer.snapshot.updated",
+      "related_workflow_id": "wf-domain-classification",
+      "domain": "engineering",
+      "skill_refs": [
+        "backend development",
+        "sql querying"
+      ],
+      "offer_refs": [
+        "404"
+      ],
+      "created_at": "2026-05-25T21:27:15.767631+00:00",
+      "latency_ms": 564,
+      "synthetic": true,
+      "evidence_refs": {
+        "domains": [
+          "engineering"
+        ],
+        "skills": [
+          "backend development",
+          "sql querying"
+        ],
+        "offers": [
+          "404"
+        ]
+      }
+    },
+    {
+      "event_id": "evt-0014",
+      "source": "notion",
+      "status": "retrying",
+      "event_type": "skill.graph.refreshed",
+      "related_workflow_id": "wf-market-report",
+      "domain": "sales",
+      "skill_refs": [
+        "bilingual proficiency in spanish and english",
+        "event organization"
+      ],
+      "offer_refs": [
+        "412"
+      ],
+      "created_at": "2026-05-25T21:27:15.767635+00:00",
+      "latency_ms": 601,
+      "synthetic": true,
+      "evidence_refs": {
+        "domains": [
+          "sales"
+        ],
+        "skills": [
+          "bilingual proficiency in spanish and english",
+          "event organization"
+        ],
+        "offers": [
+          "412"
+        ]
+      }
+    },
+    {
+      "event_id": "evt-0015",
+      "source": "n8n",
+      "status": "failed",
+      "event_type": "offer.snapshot.updated",
+      "related_workflow_id": "wf-webhook-sync",
+      "domain": "sales",
+      "skill_refs": [
+        "crm maintenance",
+        "client onboarding and project management"
+      ],
+      "offer_refs": [
+        "517"
+      ],
+      "created_at": "2026-05-25T21:27:15.767639+00:00",
+      "latency_ms": 638,
+      "synthetic": true,
+      "evidence_refs": {
+        "domains": [
+          "sales"
+        ],
+        "skills": [
+          "crm maintenance",
+          "client onboarding and project management"
+        ],
+        "offers": [
+          "517"
+        ]
+      }
+    },
+    {
+      "event_id": "evt-0016",
+      "source": "github",
+      "status": "delivered",
+      "event_type": "skill.graph.refreshed",
+      "related_workflow_id": "wf-offer-ingestion",
+      "domain": "finance",
+      "skill_refs": [
+        "financial analysis and modeling",
+        "monthly reporting and variance analysis"
+      ],
+      "offer_refs": [
+        "563"
+      ],
+      "created_at": "2026-05-25T21:27:15.767645+00:00",
+      "latency_ms": 675,
+      "synthetic": true,
+      "evidence_refs": {
+        "domains": [
+          "finance"
+        ],
+        "skills": [
+          "financial analysis and modeling",
+          "monthly reporting and variance analysis"
+        ],
+        "offers": [
+          "563"
+        ]
+      }
+    },
+    {
+      "event_id": "evt-0017",
+      "source": "slack",
+      "status": "delivered",
+      "event_type": "offer.snapshot.updated",
+      "related_workflow_id": "wf-skill-enrichment",
+      "domain": "hr",
+      "skill_refs": [
+        "hr cycle campaign support",
+        "hr reporting and dashboards"
+      ],
+      "offer_refs": [
+        "606"
+      ],
+      "created_at": "2026-05-25T21:27:15.767649+00:00",
+      "latency_ms": 712,
+      "synthetic": true,
+      "evidence_refs": {
+        "domains": [
+          "hr"
+        ],
+        "skills": [
+          "hr cycle campaign support",
+          "hr reporting and dashboards"
+        ],
+        "offers": [
+          "606"
+        ]
+      }
+    },
+    {
+      "event_id": "evt-0018",
+      "source": "notion",
+      "status": "delivered",
+      "event_type": "skill.graph.refreshed",
+      "related_workflow_id": "wf-domain-classification",
+      "domain": "supply",
+      "skill_refs": [
+        "gestion des approvisionnements",
+        "ordonnancement de la production"
+      ],
+      "offer_refs": [
+        "574"
+      ],
+      "created_at": "2026-05-25T21:27:15.767653+00:00",
+      "latency_ms": 749,
+      "synthetic": true,
+      "evidence_refs": {
+        "domains": [
+          "supply"
+        ],
+        "skills": [
+          "gestion des approvisionnements",
+          "ordonnancement de la production"
+        ],
+        "offers": [
+          "574"
+        ]
+      }
+    },
+    {
+      "event_id": "evt-0019",
+      "source": "n8n",
+      "status": "retrying",
+      "event_type": "offer.snapshot.updated",
+      "related_workflow_id": "wf-market-report",
+      "domain": "engineering",
+      "skill_refs": [
+        ".net development",
+        "ci/cd pipelines"
+      ],
+      "offer_refs": [
+        "638"
+      ],
+      "created_at": "2026-05-25T21:27:15.767657+00:00",
+      "latency_ms": 786,
+      "synthetic": true,
+      "evidence_refs": {
+        "domains": [
+          "engineering"
+        ],
+        "skills": [
+          ".net development",
+          "ci/cd pipelines"
+        ],
+        "offers": [
+          "638"
+        ]
+      }
+    },
+    {
+      "event_id": "evt-0020",
+      "source": "github",
+      "status": "failed",
+      "event_type": "skill.graph.refreshed",
+      "related_workflow_id": "wf-webhook-sync",
+      "domain": "finance",
+      "skill_refs": [
+        "annual financial statements preparation",
+        "budgeting and expenditure monitoring"
+      ],
+      "offer_refs": [
+        "812"
+      ],
+      "created_at": "2026-05-25T21:27:15.767660+00:00",
+      "latency_ms": 823,
+      "synthetic": true,
+      "evidence_refs": {
+        "domains": [
+          "finance"
+        ],
+        "skills": [
+          "annual financial statements preparation",
+          "budgeting and expenditure monitoring"
+        ],
+        "offers": [
+          "812"
+        ]
+      }
+    },
+    {
+      "event_id": "evt-0021",
+      "source": "slack",
+      "status": "delivered",
+      "event_type": "offer.snapshot.updated",
+      "related_workflow_id": "wf-offer-ingestion",
+      "domain": "operations",
+      "skill_refs": [
+        "développement commercial local",
+        "gestion réglementaire"
+      ],
+      "offer_refs": [
+        "878"
+      ],
+      "created_at": "2026-05-25T21:27:15.767665+00:00",
+      "latency_ms": 860,
+      "synthetic": true,
+      "evidence_refs": {
+        "domains": [
+          "operations"
+        ],
+        "skills": [
+          "développement commercial local",
+          "gestion réglementaire"
+        ],
+        "offers": [
+          "878"
+        ]
+      }
+    },
+    {
+      "event_id": "evt-0022",
+      "source": "notion",
+      "status": "delivered",
+      "event_type": "skill.graph.refreshed",
+      "related_workflow_id": "wf-skill-enrichment",
+      "domain": "finance",
+      "skill_refs": [
+        "kpi tracking",
+        "budget preparation"
+      ],
+      "offer_refs": [
+        "907"
+      ],
+      "created_at": "2026-05-25T21:27:15.767668+00:00",
+      "latency_ms": 897,
+      "synthetic": true,
+      "evidence_refs": {
+        "domains": [
+          "finance"
+        ],
+        "skills": [
+          "kpi tracking",
+          "budget preparation"
+        ],
+        "offers": [
+          "907"
+        ]
+      }
+    },
+    {
+      "event_id": "evt-0023",
+      "source": "n8n",
+      "status": "delivered",
+      "event_type": "offer.snapshot.updated",
+      "related_workflow_id": "wf-domain-classification",
+      "domain": "marketing",
+      "skill_refs": [
+        "ai agents and automation",
+        "gtm experiments measurement"
+      ],
+      "offer_refs": [
+        "228"
+      ],
+      "created_at": "2026-05-25T21:27:15.767671+00:00",
+      "latency_ms": 934,
+      "synthetic": true,
+      "evidence_refs": {
+        "domains": [
+          "marketing"
+        ],
+        "skills": [
+          "ai agents and automation",
+          "gtm experiments measurement"
+        ],
+        "offers": [
+          "228"
+        ]
+      }
+    },
+    {
+      "event_id": "evt-0024",
+      "source": "github",
+      "status": "retrying",
+      "event_type": "skill.graph.refreshed",
+      "related_workflow_id": "wf-market-report",
+      "domain": "engineering",
+      "skill_refs": [
+        "backend development",
+        "java application development"
+      ],
+      "offer_refs": [
+        "584"
+      ],
+      "created_at": "2026-05-25T21:27:15.767675+00:00",
+      "latency_ms": 971,
+      "synthetic": true,
+      "evidence_refs": {
+        "domains": [
+          "engineering"
+        ],
+        "skills": [
+          "backend development",
+          "java application development"
+        ],
+        "offers": [
+          "584"
+        ]
+      }
+    }
+  ]
+}

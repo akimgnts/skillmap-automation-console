@@ -1,0 +1,264 @@
+{
+  "export_metadata": {
+    "generated_at": "2026-05-25T21:27:15.767712+00:00",
+    "source": "skillmap_snapshot",
+    "version": "v1",
+    "total_source_rows": 876,
+    "exported_rows": 400
+  },
+  "source_summary": {
+    "source": "business_france_snapshot"
+  },
+  "totals": {
+    "offers": 400,
+    "skills": 150,
+    "domains": 11,
+    "countries": 58
+  },
+  "top_domains": [
+    {
+      "domain": "engineering",
+      "count": 94
+    },
+    {
+      "domain": "sales",
+      "count": 68
+    },
+    {
+      "domain": "supply",
+      "count": 64
+    },
+    {
+      "domain": "finance",
+      "count": 52
+    },
+    {
+      "domain": "data",
+      "count": 41
+    },
+    {
+      "domain": "operations",
+      "count": 34
+    },
+    {
+      "domain": "hr",
+      "count": 23
+    },
+    {
+      "domain": "marketing",
+      "count": 10
+    },
+    {
+      "domain": "admin",
+      "count": 6
+    },
+    {
+      "domain": "other",
+      "count": 5
+    },
+    {
+      "domain": "legal",
+      "count": 3
+    }
+  ],
+  "top_skills": [
+    {
+      "label": "project management",
+      "frequency": 117
+    },
+    {
+      "label": "business intelligence",
+      "frequency": 85
+    },
+    {
+      "label": "compliance",
+      "frequency": 60
+    },
+    {
+      "label": "data analysis",
+      "frequency": 50
+    },
+    {
+      "label": "b2b sales",
+      "frequency": 49
+    },
+    {
+      "label": "budgeting",
+      "frequency": 49
+    },
+    {
+      "label": "process optimization",
+      "frequency": 40
+    },
+    {
+      "label": "documentation",
+      "frequency": 35
+    },
+    {
+      "label": "market analysis",
+      "frequency": 33
+    },
+    {
+      "label": "crm management",
+      "frequency": 30
+    },
+    {
+      "label": "international environment",
+      "frequency": 28
+    },
+    {
+      "label": "sap",
+      "frequency": 26
+    }
+  ],
+  "top_countries": [
+    {
+      "country": "BELGIQUE",
+      "count": 88
+    },
+    {
+      "country": "ESPAGNE",
+      "count": 37
+    },
+    {
+      "country": "ETATS-UNIS",
+      "count": 34
+    },
+    {
+      "country": "PORTUGAL",
+      "count": 29
+    },
+    {
+      "country": "CANADA",
+      "count": 24
+    },
+    {
+      "country": "ALLEMAGNE",
+      "count": 21
+    },
+    {
+      "country": "SUEDE",
+      "count": 14
+    },
+    {
+      "country": "ROYAUME-UNI",
+      "count": 10
+    },
+    {
+      "country": "SUISSE",
+      "count": 9
+    },
+    {
+      "country": "ITALIE",
+      "count": 9
+    },
+    {
+      "country": "INDE",
+      "count": 9
+    },
+    {
+      "country": "CHINE",
+      "count": 8
+    }
+  ],
+  "top_titles": [
+    {
+      "title": "Business Manager (H/F)",
+      "count": 4
+    },
+    {
+      "title": "JR HR PMO (H/F)",
+      "count": 3
+    },
+    {
+      "title": "Process Engineer (H/F)",
+      "count": 2
+    },
+    {
+      "title": "VIE Management Controller (H/F)",
+      "count": 2
+    },
+    {
+      "title": "BUSINESS MANAGER (H/F)",
+      "count": 2
+    },
+    {
+      "title": "Purchasing VIE (H/F)",
+      "count": 2
+    },
+    {
+      "title": "Business Developer (H/F)",
+      "count": 2
+    },
+    {
+      "title": "COMMERCIAL TERRAIN (H/F)",
+      "count": 2
+    },
+    {
+      "title": "Data Scientist (H/F)",
+      "count": 2
+    },
+    {
+      "title": "Sales Coordinator (H/F)",
+      "count": 2
+    },
+    {
+      "title": "VIE - Supply Portfolio Manager B2B (H/F)",
+      "count": 2
+    },
+    {
+      "title": "TECH/SALES RESERVOIR SIMULATION SOFTWARE SOLUTIONS (H/F)",
+      "count": 2
+    }
+  ],
+  "top_companies": [
+    {
+      "company": "FORTIL GROUP",
+      "count": 15
+    },
+    {
+      "company": "FRATECH RP",
+      "count": 13
+    },
+    {
+      "company": "ASF ACT DIGITAL",
+      "count": 9
+    },
+    {
+      "company": "AMARIS FRANCE SAS",
+      "count": 9
+    },
+    {
+      "company": "SANOFI WINTHROP INDUSTRIE",
+      "count": 7
+    },
+    {
+      "company": "AIRBUS",
+      "count": 6
+    },
+    {
+      "company": "EFE INTERNATIONAL",
+      "count": 6
+    },
+    {
+      "company": "FAURECIA INTERIORS HOLDING",
+      "count": 6
+    },
+    {
+      "company": "TOTALENERGIES SE",
+      "count": 6
+    },
+    {
+      "company": "ALSTOM TRANSPORT SA",
+      "count": 5
+    },
+    {
+      "company": "ENGIE GLOBAL MARKETS",
+      "count": 5
+    },
+    {
+      "company": "TECHNIP ENERGIES FRANCE",
+      "count": 5
+    }
+  ]
+}

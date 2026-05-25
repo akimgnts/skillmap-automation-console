@@ -1,0 +1,343 @@
+{
+  "export_metadata": {
+    "generated_at": "2026-05-25T21:27:15.767730+00:00",
+    "source": "skillmap_snapshot",
+    "version": "v1",
+    "total_source_rows": 876,
+    "exported_rows": 17
+  },
+  "highlights": [
+    {
+      "insight_id": "ins-001",
+      "title": "Engineering remains the highest-pressure domain",
+      "summary": "94 offers currently cluster in this domain.",
+      "synthetic": true,
+      "evidence_refs": {
+        "domains": [
+          "engineering"
+        ],
+        "skills": [],
+        "offers": []
+      }
+    },
+    {
+      "insight_id": "ins-002",
+      "title": "project management is the strongest recurring automation signal",
+      "summary": "Observed in 117 exported offers.",
+      "synthetic": true,
+      "evidence_refs": {
+        "domains": [
+          "admin",
+          "data",
+          "engineering",
+          "finance",
+          "hr",
+          "operations",
+          "other",
+          "sales",
+          "supply"
+        ],
+        "skills": [
+          "project management"
+        ],
+        "offers": []
+      }
+    }
+  ],
+  "emerging_skill_clusters": [
+    {
+      "label": "project management",
+      "domains": [
+        "admin",
+        "data",
+        "engineering",
+        "finance",
+        "hr",
+        "operations",
+        "other",
+        "sales",
+        "supply"
+      ],
+      "frequency": 117,
+      "synthetic": true,
+      "evidence_refs": {
+        "skills": [
+          "project management"
+        ],
+        "domains": [
+          "admin",
+          "data",
+          "engineering",
+          "finance",
+          "hr",
+          "operations",
+          "other",
+          "sales",
+          "supply"
+        ]
+      }
+    },
+    {
+      "label": "business intelligence",
+      "domains": [
+        "admin",
+        "data",
+        "engineering",
+        "finance",
+        "hr",
+        "legal",
+        "marketing",
+        "operations",
+        "sales",
+        "supply"
+      ],
+      "frequency": 85,
+      "synthetic": true,
+      "evidence_refs": {
+        "skills": [
+          "business intelligence"
+        ],
+        "domains": [
+          "admin",
+          "data",
+          "engineering",
+          "finance",
+          "hr",
+          "legal",
+          "marketing",
+          "operations",
+          "sales",
+          "supply"
+        ]
+      }
+    },
+    {
+      "label": "compliance",
+      "domains": [
+        "admin",
+        "data",
+        "engineering",
+        "finance",
+        "hr",
+        "legal",
+        "operations",
+        "other",
+        "sales",
+        "supply"
+      ],
+      "frequency": 60,
+      "synthetic": true,
+      "evidence_refs": {
+        "skills": [
+          "compliance"
+        ],
+        "domains": [
+          "admin",
+          "data",
+          "engineering",
+          "finance",
+          "hr",
+          "legal",
+          "operations",
+          "other",
+          "sales",
+          "supply"
+        ]
+      }
+    },
+    {
+      "label": "data analysis",
+      "domains": [
+        "data",
+        "engineering",
+        "finance",
+        "hr",
+        "marketing",
+        "operations",
+        "sales",
+        "supply"
+      ],
+      "frequency": 50,
+      "synthetic": true,
+      "evidence_refs": {
+        "skills": [
+          "data analysis"
+        ],
+        "domains": [
+          "data",
+          "engineering",
+          "finance",
+          "hr",
+          "marketing",
+          "operations",
+          "sales",
+          "supply"
+        ]
+      }
+    },
+    {
+      "label": "b2b sales",
+      "domains": [
+        "engineering",
+        "hr",
+        "operations",
+        "sales",
+        "supply"
+      ],
+      "frequency": 49,
+      "synthetic": true,
+      "evidence_refs": {
+        "skills": [
+          "b2b sales"
+        ],
+        "domains": [
+          "engineering",
+          "hr",
+          "operations",
+          "sales",
+          "supply"
+        ]
+      }
+    },
+    {
+      "label": "budgeting",
+      "domains": [
+        "data",
+        "engineering",
+        "finance",
+        "hr",
+        "operations",
+        "sales",
+        "supply"
+      ],
+      "frequency": 49,
+      "synthetic": true,
+      "evidence_refs": {
+        "skills": [
+          "budgeting"
+        ],
+        "domains": [
+          "data",
+          "engineering",
+          "finance",
+          "hr",
+          "operations",
+          "sales",
+          "supply"
+        ]
+      }
+    }
+  ],
+  "domain_pressure_signals": [
+    {
+      "domain": "engineering",
+      "count": 94,
+      "synthetic": true,
+      "evidence_refs": {
+        "domains": [
+          "engineering"
+        ]
+      }
+    },
+    {
+      "domain": "sales",
+      "count": 68,
+      "synthetic": true,
+      "evidence_refs": {
+        "domains": [
+          "sales"
+        ]
+      }
+    },
+    {
+      "domain": "supply",
+      "count": 64,
+      "synthetic": true,
+      "evidence_refs": {
+        "domains": [
+          "supply"
+        ]
+      }
+    },
+    {
+      "domain": "finance",
+      "count": 52,
+      "synthetic": true,
+      "evidence_refs": {
+        "domains": [
+          "finance"
+        ]
+      }
+    },
+    {
+      "domain": "data",
+      "count": 41,
+      "synthetic": true,
+      "evidence_refs": {
+        "domains": [
+          "data"
+        ]
+      }
+    },
+    {
+      "domain": "operations",
+      "count": 34,
+      "synthetic": true,
+      "evidence_refs": {
+        "domains": [
+          "operations"
+        ]
+      }
+    }
+  ],
+  "automation_opportunities": [
+    {
+      "title": "Automate domain drift review for high-volume skills",
+      "workflow_ref": "wf-domain-classification",
+      "synthetic": true,
+      "evidence_refs": {
+        "skills": [
+          "project management",
+          "business intelligence"
+        ],
+        "domains": [
+          "admin",
+          "data",
+          "engineering",
+          "finance",
+          "hr",
+          "operations",
+          "other",
+          "sales",
+          "supply"
+        ]
+      }
+    },
+    {
+      "title": "Publish weekly market enrichment digest to Slack/Notion",
+      "workflow_ref": "wf-webhook-sync",
+      "synthetic": true,
+      "evidence_refs": {
+        "skills": [],
+        "domains": [
+          "engineering"
+        ]
+      }
+    }
+  ],
+  "market_anomalies": [
+    {
+      "title": "High recurrence of cross-domain management vocabulary",
+      "summary": "Generic orchestration skills still dominate several adjacent domains.",
+      "synthetic": true,
+      "evidence_refs": {
+        "skills": [
+          "project management"
+        ],
+        "domains": [
+          "engineering"
+        ]
+      }
+    }
+  ]
+}
